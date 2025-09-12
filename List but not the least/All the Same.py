@@ -20,6 +20,7 @@ assert all_the_same([1, 1, 1, 2]) == False
 assert all_the_same([]) == True
 assert all_the_same([1]) == True
 assert all_the_same([3, 3, 3, 3]) == True
+assert all_the_same([1, "hgf", 1]) == False
 
 print("The mission is done! Click 'Check Solution' to earn rewards!")
 
