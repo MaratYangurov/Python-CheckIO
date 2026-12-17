@@ -23,19 +23,9 @@ def log(text: str) -> str:
         else:
             digit_count = 0
             result = result + char
-<<<<<<< HEAD
     return result
 
 
 text = "Alex: 79161234567, John: 79876543210, Bob: 79876543210"
 
-=======
-
-
-
-    return result
-
-
-text = "Alex: 79161234567, John: 79876543210"
->>>>>>> 14e7a8c0b2f090c4a9aef697dcf97ec71f8b5e15
 print(log(text))
