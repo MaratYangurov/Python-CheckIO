@@ -39,11 +39,6 @@ def analyze_events(events: list) -> dict:
     return stats
 
 
-
-
-
-
-
 events = [
     ("alice", "login", 10),
     ("bob", "login", 5),
